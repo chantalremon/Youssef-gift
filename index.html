@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Youssef — New Year Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #141417;
+      --text: #f5f5f6;
+      --muted: #a1a1aa;
+      --border: #27272a;
+      --accent: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 28px 18px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    .en-tag {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      direction: ltr;
+      text-align: left;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 30px; font-weight: 700; margin-bottom: 6px; }
+    .subtitle { color: var(--muted); font-size: 15px; }
+    section { margin-bottom: 36px; }
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 18px;
+    }
+    .section-title h2 { font-size: 20px; font-weight: 600; }
+    .section-title span {
+      font-size: 12px;
+      color: var(--muted);
+      direction: ltr;
+      letter-spacing: 0.08em;
+    }
+    .letter {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      white-space: pre-line;
+      font-size: 15.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 14.5px; }
+    .song {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .song-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .song-title { font-size: 17px; font-weight: 700; direction: ltr; }
+    .song p { color: var(--muted); font-size: 14.5px; margin-bottom: 12px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--bg);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .wish-box { text-align: center; padding-top: 8px; }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      padding: 24px;
+      text-align: center;
+    }
+    .modal h3 { font-size: 21px; margin-bottom: 10px; }
+    .modal p { color: var(--muted); font-size: 15px; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="en-tag">NEW YEAR &amp; ANNIVERSARY — FOR YOUSSEF</div>
+      <h1>كل سنة وإنت طيب يا يوسف 🤍</h1>
+      <p class="subtitle">صفحة بسيطة من نونا فيها كلام، ذكريات، وأغاني ليها معنى.</p>
+    </header>
+
+    <section>
+      <div class="section-title">
+        <h2>الرسالة</h2>
+        <span>LETTER</span>
+      </div>
+      <div class="letter">يا يوسف،
+مع بداية السنة الجديدة، كنت حابة أقف لحظة وأقولك شكراً. شكراً على سنة كاملة من الونس والضحك وإنك موجود دايماً في وقتك. يمكن ساعات الأيام بتاخدنا ومبنعرفش نعبر عن قد إيه وجود شخص معين بيفرق، بس حقيقي وجودك في حياتي من أكتر الحاجات اللي بقدّرها وممتنة ليها.
+مهما كان اليوم صعب أو مليان تفاصيل، مجرد الكلام معاك بيخليه أخف وأحلى. أتمنى تكون الصفحة دي ذكرى بسيطة تفكرك دايماً بقد إيه إنت شخص غالي عندي.
+— نونا 🤍</div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>الذكريات</h2>
+        <span>MEMORIES</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>البداية</h3>
+          <p>من أول أيام اتعرفنا فيها، ومحدش فينا كان متخيل إننا هنوصل لكل الضحك والونس والراحة اللي بينا دلوقتي.</p>
+        </article>
+        <article class="card">
+          <h3>الضحك</h3>
+          <p>كل الهزار والكلام اللي بيطوّل من غير ما نحس بالوقت، والضحك اللي بجد بيغيّر مود أي يوم تقيل.</p>
+        </article>
+        <article class="card">
+          <h3>الراحة وعلى طبيعتنا</h3>
+          <p>أحلى حاجة فيك إن الواحد يقدر يكون على طبيعته تماماً معاك من غير أي تجميل أو خوف من سوء فهم.</p>
+        </article>
+        <article class="card">
+          <h3>اللي جاي</h3>
+          <p>نفسي نفضل دايماً سند لبعض في كل السنين الجاية، ونحقق كل اللي بنتمناه وإحنا مبسوطين وفخورين ببعض.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>الأغاني</h2>
+        <span>PLAYLIST</span>
+      </div>
+
+      <article class="song">
+        <div class="song-top">
+          <div class="song-title">Ganna Tekfena</div>
+          <a class="btn" href="https://open.spotify.com/track/3aUaEoTAJjQLWpMNOW0yTI?si=eux6b3RZRDS_esdmc1IGjQ&utm_source=copy-link" target="_blank" rel="noopener">اسمع على Spotify</a>
+        </div>
+        <p>الأغنية دي بالذات مش مجرد أغنية حبيتها، أنا حاسة إنها بتمثل جزء كبير من حكايتنا. يمكن الطريق مكنش سهل، وكان فيه مشاكل وحاجات كتير وقفت قدامنا، وأيام مكنتش عارفة فيها إحنا رايحين على فين، بس وسط كل ده كان لسه فيه حاجات حلوة تستاهل. اخترتها عشان بتفكرني إن مش لازم كل حاجة تكون مثالية عشان يكون فيها سعادة، وإن ساعات وجود شخص معين بيخلي كل حاجة أهون وأحلى. ونفسي مهما قابلتنا أيام صعبة، نفضل نعرف نلاقي الخير والفرحة في وجود بعض. ❤️</p>
+      </article>
+
+      <article class="song">
+        <div class="song-top">
+          <div class="song-title">Sabahek</div>
+          <a class="btn" href="https://open.spotify.com/track/4tQONYPRwHPqbD6URrqqWP?si=rUguQr5BT2OxddwHr_FofQ&utm_source=copy-link" target="_blank" rel="noopener">اسمع على Spotify</a>
+        </div>
+        <p>الأغنية دي ليها مكان مختلف عندي، عشان مش أنا اللي اخترتها الأول، إنت اللي بعتهالي في وقتها. يمكن إنت مكنتش تعرف قد إيه أنا اتبسطت وكسفت، بس أنا فاكرة الإحساس ده كويس أوي. كل ما بسمعها بفتكر اللحظة دي وببتسم، وعشان كده كان لازم تكون موجودة هنا. يمكن إنت نسيت إنك بعتهالي، بس أنا محبتش أنسى اللحظة اللي فرحتني فيها. ❤️</p>
+      </article>
+
+      <article class="song">
+        <div class="song-top">
+          <div class="song-title">Saheb</div>
+          <a class="btn" href="https://open.spotify.com/track/0JqOhczTpOmZOUEjxOXFb1?si=V9iUZuHiQnCNQj2jN14DeA&utm_source=copy-link" target="_blank" rel="noopener">اسمع على Spotify</a>
+        </div>
+        <p>الأغنية دي حاسة إنها بتتكلم عنك إنت بالذات، وعن حاجات كتير بتعملها معايا يمكن إنت مش واخد بالك منها. إنت فعلاً وجودك بيفرق معايا أكتر ما تتخيل. كل ما بسمعها بفتكر مواقف كتير بينا وبحس قد إيه أنا محظوظة بوجودك. ونفسي تعرف إني مقدّرة كل حاجة بتعملها عشاني، ونفسي أفضل دايماً ليك نفس السند اللي إنت بتكونه ليا. ❤️</p>
+      </article>
+    </section>
+
+    <section class="wish-box">
+      <button class="btn" id="openWishBtn" type="button">افتح آخر أمنية ✨</button>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="wishModal" role="dialog" aria-modal="true" aria-labelledby="wishTitle">
+    <div class="modal">
+      <h3 id="wishTitle">آخر أمنية ✨</h3>
+      <p>أتمنى السنة الجديدة تكون أحلى عليك من كل اللي فات، وتجيبلك راحة بال ونجاح وفرحة من قلبك. وربنا يديم بينا الضحك والونس ونفضل دايماً في حياة بعض بكل خير. كل سنة وإنت طيب يا يوسف. 🤍</p>
+      <button class="btn btn-ghost" id="closeWishBtn" type="button">إغلاق</button>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('wishModal');
+    const openBtn = document.getElementById('openWishBtn');
+    const closeBtn = document.getElementById('closeWishBtn');
+
+    openBtn.addEventListener('click', () => modal.classList.add('open'));
+    closeBtn.addEventListener('click', () => modal.classList.remove('open'));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
